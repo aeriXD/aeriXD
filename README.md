@@ -1,4 +1,10 @@
-## Hi there 👋
+## hello! :D
+i am aeri (no sh1t, u already saw it in my username)
+i mostly create joke repositories, cuz I can't program :/
+
+i do not use generative ai in my code, because I think that u gotta program things urself
+
+have a nice day (or night), stranger! (don't ask about morning or evening)
 
 <!--
 **aeriXD/aeriXD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
